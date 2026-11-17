@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">JARVIS</string>
+    <string name="accessibility_service_description">JARVIS Accessibility Service allows your local AI agents to observe permitted screen state and execute user-approved navigation actions safely on-device.</string>
+</resources>
